@@ -8,3 +8,11 @@ movieList.append(mov2)
 movieList.append(mov3)
 
 print ("MoviewList : ", movieList)
+
+
+NewMoviewList =[]
+NewMoviewList.append(input("Enter the name of the movie: "))
+NewMoviewList.append(input("Enter the name of the movie: "))
+NewMoviewList.append(input("Enter the name of the movie: "))
+
+print ("NewMoviewList : ", NewMoviewList)
